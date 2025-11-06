@@ -33,8 +33,7 @@ npm install
 # Copy environment file and configure
 cp .env.example .env
 
-# Edit .env file with your JWT secret
-# JWT_SECRET=your_very_secure_jwt_secret_here
+
 
 # Start development server
 npm run dev
